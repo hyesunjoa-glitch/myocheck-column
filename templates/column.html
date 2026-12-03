@@ -97,7 +97,7 @@
 
     {# ── 📑 결과지 목차: 이 질문은 어디서 답하나 ── #}
     {% if product.toc %}
-    {% set hit = (product.toc | selectattr('chapter', 'equalto', col.report_chapter) | list | first) if col.report_chapter else none %}
+    {% set hit = (product.toc | selectattr('chapter', 'equalto', col.report_chapter) | list | first) if col.report_chapter is not none else none %}
     <section class="block" id="report" aria-labelledby="report-h">
       <h2 class="sec-h" id="report-h"><span aria-hidden="true">📑</span> 결과지에서는 이런 것까지 알 수 있어요</h2>
       <p class="sec-sub">「{{ product.name }}」에 {% if product.solo %}내 사주를{% else %}내 사주와 그 사람 사주를{% endif %} 넣으면 나오는 것들이에요.{% if hit %} 이 글의 질문은 <strong>{{ hit.chapter }}장</strong>에서 풀려요.{% endif %}</p>
