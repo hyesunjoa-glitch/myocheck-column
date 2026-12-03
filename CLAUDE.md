@@ -92,6 +92,12 @@
   - (끝남) i-begged-is-it-over 인용 날짜를 원본(research/youtube_raw_all.json)대로 고침 — 「헤어진지 한달이 넘은…」 2022년 3월(헬로열매), 「두달동안 매달렸지만…」 2024년 6월(박코). research/concern-sources.yml 예전 기록(2025년·김유신)도 고침. 휴대폰 폭 화면 확인.
   - 네이버 임시저장 글(logNo 224467805081)은 클로드가 못 지움: 업리카 delete_post는 「임시저장 글은 네이버에서 지우세요」(naver_draft_unpublished), 클로드 브라우저는 blog.naver.com 막힘 → 사장님이 네이버 글쓰기 화면 「저장」 옆 숫자 → 그 글 삭제.
 - 대기: ① 네이버 임시저장 글 삭제(사장님 손) ② 예약 블로그는 맥 크롬(업리카 확장)이 켜져 있어야 제시간에 나감.
+- (12/4 새벽) **구글 색인 요청 — 11월 칼럼 35개 줄**(순서 /home/claude/handoff/index_queue_1204.txt, 다음 대화엔 아래 목록이 기준):
+  - 서치 콘솔 개요 숫자(12/4 확인): 색인됨 5 · 안 됨 57(발견됨-색인 안 됨 30, 크롤링됨-색인 안 됨 27). 검사한 35개 중 「이미 등록됨」은 0개. 「Google이 이 URL을 모름·참조 사이트맵 없음」으로 나온 주소가 여럿 → (추측) 사이트맵을 구글이 최근에 다시 안 읽음. 다음에 Sitemaps에서 sitemap.xml 다시 제출해 볼 것.
+  - 「색인 생성 요청됨」 확인 31개: newyear-2027 15편 전부(red-sheep-year-2027 ~ newyear-fortune-prompt), 비교·재회 5편(reunion-saju-where-and-how·free-vs-paid·tarot-vs-saju·consulting-vs-saju·chatgpt-saju-vs-saju-site), 궁합 9편(mbti-vs-saju·tti-gunghap-vs-saju·wonjin·four-year-age-gap·bad-gunghap-marriage·gunghap-question-list·on-off-again·spark-bad-match·comfortable-vs-exciting), ex-texts-at-christmas·reunion-after-two-years.
+  - i-begged-is-it-over: 요청 버튼은 눌렀으나 그때 사장님 맥 연결이 끊겨 결과 확인 못 함 → 다음에 한 번 더 검사.
+  - 남은 3개: breakup/no-future-together-meaning · reunion/every-tarot-says-different · breakup/i-never-said-i-was-hurt.
+  - 하루 한도는 10개가 아니었음(이날 31개 넘게 됨). 서치 콘솔은 이번엔 /u/1/ 없이 열림(클로드 브라우저에 사장님 구글 로그인).
 
 ## 지금 상태 (2026-10-08 저녁, 18:55 갱신 — 위 10/26 항목이 더 최신)
 - 사이트 공개 중, 검색 허용(allow_indexing: true), 첫 발행일 2026-10-06, 하루 1편 예약 발행 (매일 한국 시간 0시 10분).
