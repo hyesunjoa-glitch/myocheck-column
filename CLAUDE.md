@@ -98,6 +98,7 @@
   - i-begged-is-it-over: 요청 버튼은 눌렀으나 그때 사장님 맥 연결이 끊겨 결과 확인 못 함 → 다음에 한 번 더 검사.
   - 남은 3개: breakup/no-future-together-meaning · reunion/every-tarot-says-different · breakup/i-never-said-i-was-hurt.
   - 하루 한도는 10개가 아니었음(이날 31개 넘게 됨). 서치 콘솔은 이번엔 /u/1/ 없이 열림(클로드 브라우저에 사장님 구글 로그인).
+- (12/4 15시) 사장님 「네이버 콘솔은 냅둬도 돼?」 → 확인: 배포마다 indexnow 단계가 네이버(searchadvisor.naver.com/indexnow)·빙에 바뀐 주소를 보냄, 12/3 배포 기록에 둘 다 「→ 200」(받음). 이제 이 작업방에서 `gh run view <번호> --log`로 배포 기록이 읽힘(10/26엔 막혔음). 네이버는 손으로 낼 것 없음. 한 달에 한 번 서치어드바이저에서 수집 오류만 보기로 안내.
 
 ## 지금 상태 (2026-10-08 저녁, 18:55 갱신 — 위 10/26 항목이 더 최신)
 - 사이트 공개 중, 검색 허용(allow_indexing: true), 첫 발행일 2026-10-06, 하루 1편 예약 발행 (매일 한국 시간 0시 10분).
