@@ -348,6 +348,18 @@ def reviewer_jsonld(site) -> str:
     links = [l["url"] for l in (rv.get("links") or []) if isinstance(l, dict) and l.get("url")]
     if links:
         person["sameAs"] = links
+    ad = rv.get("advisor") or {}
+    if ad.get("name"):   # 사주 자문 — 자격은 이 사람 것만 이 사람에게 붙여요
+        adv = {"@type": "Person", "@id": site["base_url"] + "/about/#advisor", "name": ad["name"],
+               "url": site["base_url"] + "/about/#advisor", "worksFor": person["worksFor"]}
+        if ad.get("role"):
+            adv["jobTitle"] = ad["role"]
+        if ad.get("work"):
+            adv["description"] = str(ad["work"])
+        if ad.get("credentials"):
+            adv["hasCredential"] = {"@type": "EducationalOccupationalCredential", "name": str(ad["credentials"])}
+        person.pop("@context")
+        return json.dumps({"@context": "https://schema.org", "@graph": [person, adv]}, ensure_ascii=False).replace("</", "<\\/")
     return json.dumps(person, ensure_ascii=False).replace("</", "<\\/")
 
 

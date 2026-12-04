@@ -38,6 +38,19 @@
       {% if rv.links %}<p class="person-links">{% for l in rv.links %}<a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a>{% endfor %}</p>
       {% else %}{{ blank("본인 이름으로 된 공개 링크 (있을 때만)", "인스타·블로그 등. 검색엔진이 「이 사람이 실제로 있다」고 확인하는 데 써요.") }}{% endif %}
     </section>
+    {% set ad = rv.advisor or {} %}
+    {% if ad.name %}
+    <section class="person person-advisor" id="advisor" aria-label="사주 자문 소개">
+      <div class="person-top">
+        <span class="person-face person-initial" aria-hidden="true">{{ ad.name[:1] }}</span>
+        <div><p class="person-name">{{ ad.name }}</p><p class="person-role">{{ ad.role }}</p></div>
+      </div>
+      <dl class="person-facts">
+        {% if ad.credentials %}<div><dt>자격</dt><dd>{{ ad.credentials }}</dd></div>{% endif %}
+        {% if ad.work %}<div><dt>묘책에서 하는 일</dt><dd>{{ ad.work }}</dd></div>{% endif %}
+      </dl>
+    </section>
+    {% endif %}
 
     <h2 id="process">글 한 편이 올라가기까지</h2>
     <ol class="steps">
