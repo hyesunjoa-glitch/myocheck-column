@@ -93,7 +93,12 @@
   - 네이버 임시저장 글(logNo 224467805081)은 클로드가 못 지움: 업리카 delete_post는 「임시저장 글은 네이버에서 지우세요」(naver_draft_unpublished), 클로드 브라우저는 blog.naver.com 막힘 → 사장님이 네이버 글쓰기 화면 「저장」 옆 숫자 → 그 글 삭제.
 - 대기: ① 네이버 임시저장 글 삭제(사장님 손) ② 예약 블로그는 맥 크롬(업리카 확장)이 켜져 있어야 제시간에 나감.
 - (12/4 새벽) **구글 색인 요청 — 11월 칼럼 35개 줄**(순서 /home/claude/handoff/index_queue_1204.txt, 다음 대화엔 아래 목록이 기준):
-  - 서치 콘솔 개요 숫자(12/4 확인): 색인됨 5 · 안 됨 57(발견됨-색인 안 됨 30, 크롤링됨-색인 안 됨 27). 검사한 35개 중 「이미 등록됨」은 0개. 「Google이 이 URL을 모름·참조 사이트맵 없음」으로 나온 주소가 여럿 → (추측) 사이트맵을 구글이 최근에 다시 안 읽음. 다음에 Sitemaps에서 sitemap.xml 다시 제출해 볼 것.
+  - 서치 콘솔 개요 숫자(12/4 확인): 색인됨 5 · 안 됨 57(발견됨-색인 안 됨 30, 크롤링됨-색인 안 됨 27). 검사한 35개 중 「이미 등록됨」은 0개. 「Google이 이 URL을 모름·참조 사이트맵 없음」으로 나온 주소가 여럿 → 사이트맵 문제는 아님(12/4 15시 확인: sitemap.xml 마지막으로 읽은 날 12/4·성공·발견 66페이지 — 다시 제출할 필요 없음).
+- (12/4 15시) **중간 점검(서치 콘솔·칼럼 GA4)** — 사장님 「실적 어때, 디벨롭할 것」:
+  - 색인: 10/27~11/6 약 30개 → **11/7쯤 5개로 떨어짐**. 홈·about·상품 안내 4장·10월 글 대부분이 「크롤링됨-색인 안 됨」으로 바뀜(마지막 크롤 대부분 10월). 기술 문제 아님(실제 페이지 noindex 없음·canonical 자기 주소·robots 전부 허용·사이트맵 정상). 10/30~11/9 사이 저장소 수정은 GA4 1건뿐. 구글 11월 코어 업데이트는 11/10 시작~11/24 끝 — 우리 하락(11/7쯤)이 며칠 앞서서 원인 단정 못 함. (추측) 새 사이트·외부 링크 적음·같은 틀 글이 매일 늘어 구글이 신뢰를 다시 매김.
+  - 실적: 10/7~12/1 클릭 18·노출 363·평균 순위 19.8. 10/7~10/27(28일) 클릭 8·노출 203 → 11/4~12/1(28일) 클릭 4·노출 37.
+  - 칼럼 GA4(속성 p558022315, 10/6~12/3): 방문 132(직접 34·네이버 블로그 utm 33+15·본 사이트 배너 26·구글 18·인스타 2·네이버 검색 2·ChatGPT 1·Gemini 1 — AI 유입 첫 기록). 상품 버튼 클릭(column_cta_click) 25 — 네이버 블로그 10·구글 6·직접 3·배너 3·인스타 3. 구매는 판매 사이트 GA4에서 안 봄.
+  - 클로드 브라우저 analytics.google.com 허락은 「한 번씩」만 됨(주소 이동마다 다시 허락).
   - 「색인 생성 요청됨」 확인 31개: newyear-2027 15편 전부(red-sheep-year-2027 ~ newyear-fortune-prompt), 비교·재회 5편(reunion-saju-where-and-how·free-vs-paid·tarot-vs-saju·consulting-vs-saju·chatgpt-saju-vs-saju-site), 궁합 9편(mbti-vs-saju·tti-gunghap-vs-saju·wonjin·four-year-age-gap·bad-gunghap-marriage·gunghap-question-list·on-off-again·spark-bad-match·comfortable-vs-exciting), ex-texts-at-christmas·reunion-after-two-years.
   - i-begged-is-it-over: 요청 버튼은 눌렀으나 그때 사장님 맥 연결이 끊겨 결과 확인 못 함 → 다음에 한 번 더 검사.
   - 남은 3개: breakup/no-future-together-meaning · reunion/every-tarot-says-different · breakup/i-never-said-i-was-hurt.
