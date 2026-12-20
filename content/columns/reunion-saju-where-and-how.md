@@ -111,7 +111,7 @@ cta_line: 여기저기 말고, 두 사람 사주로 한 번에 보기
 
 **연락을 기다리는 중이라면**
 
-- [헤어진 사람, 연락 올까?](/reunion/will-my-ex-contact-me/) — 기다리기 전에 먼저 볼 세 가지
+- [헤어진 남친 연락 오는 시기, 정해져 있나요?](/reunion/when-will-my-ex-contact-me/) — 기다리는 동안 먼저 볼 것들
 - [헤어진 남친 연락 오는 시기, 정해져 있나요?](/reunion/when-will-my-ex-contact-me/)
 - [먼저 연락하면 지는 건가요? 재회는 기다려야 하나요?](/reunion/should-i-text-first/)
 

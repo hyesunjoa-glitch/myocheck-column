@@ -40,6 +40,7 @@ next_questions:
 
 keywords: [헤어진 연락, 재회 가능성, 이별 후 미련, 스토리 확인, 먼저 연락, 재회 타이밍]
 status: 승인
+merged_into: when-will-my-ex-contact-me   # 2026-12-21 사장님 「승인」으로 합침 — 옛 주소는 새 글로 넘어가요
 date: 2026-10-05
 updated:
 reviewer: 공혜선
