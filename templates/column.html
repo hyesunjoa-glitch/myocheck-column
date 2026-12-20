@@ -205,15 +205,15 @@
       {% endif %}
     </section>
 
-    {# ── 👀 같이 궁금해한 것 ── #}
+    {# ── 👀 같은 고민, 이어서 — 같은 주제 묶음(topic_groups.json) 먼저, 대표 글 맨 앞 ── #}
     <section class="block" id="more" aria-labelledby="more-h">
-      <h2 class="sec-h" id="more-h"><span aria-hidden="true">👀</span> 이 글을 본 분들이 다음으로 궁금해한 것</h2>
+      <h2 class="sec-h" id="more-h"><span aria-hidden="true">👀</span> 같은 고민, 이어서 읽어 보세요</h2>
 
       {% if related or col.next_questions %}
       <div class="rail">
         {% for r in related %}
         <a class="tile" href="{{ root }}{{ r.url_path }}">
-          <span class="tile-art tile-q" aria-hidden="true"><b>Q.</b><i>새 칼럼</i></span>
+          <span class="tile-art tile-q" aria-hidden="true"><b>Q.</b><i>{% if r.slug == topic_lead %}먼저 읽기{% else %}이어 읽기{% endif %}</i></span>
           <span class="tile-cat">{{ r.cat.name }}</span>
           <span class="tile-title">{{ r.title }}</span>
         </a>
