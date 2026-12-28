@@ -17,7 +17,7 @@ reunion:
   hook: 다시 연락이 올 시기와 가능성, 사주로 확인해 보세요.
   float_line: 그 사람 연락, 언제쯤일까?
   question: 그 사람 연락, 언제쯤 올까?      # 함께 보면 좋은 사주 카드에 크게 들어가는 한 줄
-  url: "https://www.myocheck.kr/f/cmujwoetf000104lfp1dzc61l?step=step_intro"
+  url: "https://www.myocheck.kr/products/reunion-last-train"
 
   # 📑 결과지 목차 — 상품마다 한 번만 적어요. 칼럼은 report_chapter: 숫자 로 "이 질문에 답하는 장"만 가리켜요.
   #    gives: 그 장에서 실제로 받는 것 (결과지 소제목 그대로)
@@ -99,7 +99,7 @@ breakup:
   hook: 같은 이별을 반복하지 않으려면, 이유부터 알아야 해요.
   float_line: 우리는 왜 헤어졌을까?
   question: 우리, 진짜 왜 헤어진 걸까?       # 함께 보면 좋은 사주 카드에 크게 들어가는 한 줄
-  url: "https://www.myocheck.kr/f/cmte4ye1u000104jjhrofyz04?step=step_intro"
+  url: "https://www.myocheck.kr/products/their-heart"
 
   # 📑 결과지 목차 — 사장님이 준 결과지 이미지(2026-10-04) 그대로. 5장은 뺐어요.
   toc:
@@ -155,7 +155,7 @@ breakup:
     - q: 그 사람 생일을 모르면 어떻게 해요?
       a: 그 사람 생년월일은 꼭 있어야 해요. 두 사람 사주를 나란히 놓고 보는 풀이라서, 생년월일이 없으면 결과지를 만들 수 없어요. 태어난 시간은 몰라도 괜찮아요.
     - q: 가격은 얼마인가요?
-      a: "지금은 29,900원이에요. (정가 39,900원) 할인 가격은 바뀔 수 있어서, 정확한 금액은 상품 화면에서 한 번 더 확인해 주세요."
+      a: "지금은 29,900원이에요. (정가 49,900원) 할인 가격은 바뀔 수 있어서, 정확한 금액은 상품 화면에서 한 번 더 확인해 주세요."
     - q: 내 정보는 어떻게 보관되나요?
       a: 입력한 정보는 결과지를 만드는 데만 쓰고, 다른 곳에 보내지 않아요. 자세한 내용은 묘책 개인정보 보호방침에서 볼 수 있어요.
 
@@ -176,7 +176,7 @@ gunghap:
   button: 그 사람과 내 궁합 보기
   question: 우리, 진짜 맞는 사이일까?
   hook: 두 사람의 사주를 나란히 놓고 보면 보이는 것들이 있어요.
-  url: "https://www.myocheck.kr/f/cmucyw6j7000304l3uuzt3nl2?step=step_intro"
+  url: "https://www.myocheck.kr/products/next-flower-match"
 
   # 📑 결과지 목차 — 타이탄 사주 결과지 구성 그대로 (2026-10-04 확인)
   toc:
@@ -239,7 +239,7 @@ newyear-2027:
   button: 내 2027년 미리 보기
   question: 내 2027년, 어떤 해가 될까?
   hook: 2027년에 크게 터지는 운과 조심할 함정, 먼저 확인해 보세요.
-  url: "https://www.myocheck.kr/f/cmuqq6qsn000304jox1gznw02?step=step_intro"
+  url: "https://www.myocheck.kr/products/newyear"
   edition: 2027 신년사주 스포일러
   delivery: 결제 후 10분 안에 결과지 전달   # 2026-10-20 사장님 확인
   toc:                    # 결과지 목차 (2026-10-08 사장님이 준 이미지 그대로 — 장마다 설명은 아직 없어 제목만)
