@@ -179,3 +179,10 @@ categories:
 
 # 글 아래 「함께 보면 좋은 사주」 카드 — 2026-10-08 사장님 결정으로 뺌 (버튼이 많으면 어디 누를지 고민하다 안 누르기 쉬워서). 다시 켜려면 true
 show_other_products: false
+
+# 재회·이별 글 끝(자주 묻는 질문 아래)에 붙는 「재회 가능성 무료로 보기」 칸 한 개. 끄려면 url을 비우기
+#   · 버튼을 늘리지 않으려고(위 10/08 결정) 본문 가운데가 아니라 글 끝에 하나만 둬요.
+free_test:
+  url: https://www.myocheck.kr/free/reunion
+  categories: [reunion, breakup]
+  skip: [chatgpt-saju-vs-saju-site, why-saju-results-differ]   # 재회 고민 글이 아닌 것

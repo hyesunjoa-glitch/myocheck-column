@@ -500,6 +500,10 @@ def build(preview: bool, today: dt.date | None = None) -> list[dict]:
                    read_min=max(1, round(len(plain(markdown.markdown(c["body_md"]))) / 500)),
                    cta_url={pos: tracked_url(prod.get("url", ""), position=pos, slug=c["slug"], product_key=prod_key)
                             for pos in ("cta_mid", "cta_sticky", "cta_toc")})
+        # 재회·이별 글 끝의 「재회 가능성 무료로 보기」 칸 (site.yml free_test)
+        ft = site.get("free_test") or {}
+        ctx["free_test_url"] = (tracked_url(ft.get("url", ""), position="free_end", slug=c["slug"], product_key="free_reunion")
+                                if ft.get("url") and c.get("category") in ft.get("categories", []) and c["slug"] not in ft.get("skip", []) else "")
         # 카톡·SNS 공유 미리보기 이미지 — 글 전용(static/og/주소.jpg, scripts/make_og.py로 만듦)이 있으면 그것, 없으면 기본 이미지
         ctx["og_image"] = f"{base}/static/og/{c['slug']}.jpg" if (STATIC / "og" / f"{c['slug']}.jpg").exists() else og_default
         c["body_html"] = render_body(c, env, ctx)

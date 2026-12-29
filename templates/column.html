@@ -205,6 +205,17 @@
       {% endif %}
     </section>
 
+    {# ── 재회 가능성 무료로 보기 (재회·이별 글만, 글 끝에 하나) ── #}
+    {% if free_test_url %}
+    <section class="block" id="free-test" aria-labelledby="free-h">
+      <div class="free-box">
+        <h2 class="free-h" id="free-h">우리는 다시 만날 수 있을까?</h2>
+        <p>질문 10개로 재회 가능성을 숫자로 보여 드려요. 가입도 생일도 묻지 않아요.</p>
+        <a class="toc-btn" href="{{ free_test_url }}" data-cta="free_end" data-product="free_reunion" data-column="{{ col.slug }}">내 재회 가능성 무료로 보기 →</a>
+      </div>
+    </section>
+    {% endif %}
+
     {# ── 👀 같은 고민, 이어서 — 같은 주제 묶음(topic_groups.json) 먼저, 대표 글 맨 앞 ── #}
     <section class="block" id="more" aria-labelledby="more-h">
       <h2 class="sec-h" id="more-h"><span aria-hidden="true">👀</span> 같은 고민, 이어서 읽어 보세요</h2>

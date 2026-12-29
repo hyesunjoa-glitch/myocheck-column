@@ -382,3 +382,8 @@ html[data-tone="formal"] .t-casual, html[data-tone="casual"] .t-formal { display
 
 /* 글 정보(읽는 시간·작성·날짜) — 2026-10-26 사장님: 맨 아래로 */
 .meta-end { margin: 24px 20px 0; padding-top: 16px; font-size: 13.5px; }
+
+/* 재회 가능성 무료로 보기 — 재회·이별 글 끝 (2026-12-30) */
+.free-box { background: var(--ink); color: #fff; border-radius: 16px; padding: 24px 20px 20px; }
+.free-box .free-h { margin: 0 0 8px; font-size: 21px; line-height: 1.4; font-weight: 800; color: #fff; }
+.free-box p { margin: 0 0 18px; font-size: 16px; line-height: 1.6; color: #E2E2E2; word-break: keep-all; }
