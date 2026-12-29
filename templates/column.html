@@ -223,7 +223,7 @@
       {% if related or col.next_questions %}
       <div class="rail">
         {% for r in related %}
-        <a class="tile" href="{{ root }}{{ r.url_path }}">
+        <a class="tile" href="{{ r.moved_to or (root ~ r.url_path) }}">
           <span class="tile-art tile-q" aria-hidden="true"><b>Q.</b><i>{% if r.slug == topic_lead %}먼저 읽기{% else %}이어 읽기{% endif %}</i></span>
           <span class="tile-cat">{{ r.cat.name }}</span>
           <span class="tile-title">{{ r.title }}</span>

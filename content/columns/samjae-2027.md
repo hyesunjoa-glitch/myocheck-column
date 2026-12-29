@@ -3,6 +3,7 @@ title: 2027년 삼재띠는 무슨 띠예요? 들삼재·눌삼재·날삼재 �
 seo_title: '2027 삼재띠·삼재 나이, 날삼재 뜻까지'   # 검색 결과용 제목 (30자 이내)
 subtitle: 돼지·토끼·양띠의 마지막 삼재, 겁먹기 전에 알아 둘 것
 slug: samjae-2027
+moved_to: https://www.myocheck.kr/column/samjae-2027   # 2026-12-30 본 사이트로 이사 (여기 글은 기록용)
 category: newyear-2027
 product: newyear-2027
 character: geekz

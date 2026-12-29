@@ -439,7 +439,8 @@ def build(preview: bool, today: dt.date | None = None) -> list[dict]:
             c["date"] = max(c.get("date") or c["publish_on"], c["publish_on"])
             c["updated"] = max(c.get("updated") or c["date"], c["date"])
     # merged_into가 있는 글은 다른 글에 합쳐진 글 — 따로 올리지 않고 옛 주소에서 새 글로 넘겨 줘요
-    live = [c for c in columns if not c.get("merged_into") and (preview or (not c["problems"] and not c["waiting"]))]
+    # moved_to가 있는 글은 본 사이트(www)로 이사한 글 — 여기서는 안 올리고 옛 주소에서 새 주소로 넘겨 줘요
+    live = [c for c in columns if not c.get("merged_into") and not c.get("moved_to") and (preview or (not c["problems"] and not c["waiting"]))]
     live.sort(key=lambda c: (c.get("date") or dt.date.min), reverse=True)
 
     if OUT.exists():
@@ -480,6 +481,9 @@ def build(preview: bool, today: dt.date | None = None) -> list[dict]:
     _tg = json.loads((ROOT / "topic_groups.json").read_text(encoding="utf-8")) if (ROOT / "topic_groups.json").exists() else {}
     topic_of = {s: g for g in _tg.values() for s in g}
     live_by_slug = {c["slug"]: c for c in live}
+    # 이사한 글도 「이어서 읽어 보세요」에는 새 주소로 보여 줘요
+    moved_by_slug = {c["slug"]: dict(c, cat=categories.get(c.get("category"), {"key": "etc", "name": "기타", "intro": ""}))
+                     for c in columns if c.get("moved_to")}
 
     # 칼럼 페이지 — 서로 연결(함께 볼 글)되므로 주소·분류는 먼저 다 매겨 둔다
     for c in live:
@@ -511,7 +515,7 @@ def build(preview: bool, today: dt.date | None = None) -> list[dict]:
         # 「같은 고민, 이어서 읽어 보세요」 — 같은 주제 묶음(topic_groups.json, 첫 칸이 대표 글)을 먼저,
         # 6개가 안 되면 같은 분류의 최신 글로 채워요 (2026-12-21 사장님 「제안대로」)
         group = topic_of.get(c["slug"], [])
-        related = [live_by_slug[s] for s in group if s != c["slug"] and s in live_by_slug]
+        related = [live_by_slug.get(s) or moved_by_slug[s] for s in group if s != c["slug"] and (s in live_by_slug or s in moved_by_slug)]
         related += [o for o in live if o is not c and o not in related and o.get("category") == c.get("category")]
         related = related[:6]
         page = env.get_template("column.html").render(
@@ -525,17 +529,20 @@ def build(preview: bool, today: dt.date | None = None) -> list[dict]:
     # 합쳐진 글의 옛 주소 → 새 글로 바로 넘김 (구글은 0초 meta refresh를 영구 이동으로 봐요)
     for c in columns:
         target = live_by_slug.get(c.get("merged_into") or "")
+        if c.get("moved_to"):
+            target = c
         if not target:
             continue
         old_cat = categories.get(c.get("category"), {"key": "etc"})["key"]
-        new_url = f"{base}/{target['url_path']}"
+        new_url = c.get("moved_to") or f"{base}/{target['url_path']}"
+        why = "이 글은 새 주소로 옮겼어요" if c.get("moved_to") else "이 글로 합쳐졌어요"
         u = html.escape(new_url, quote=True)
         write(f"{old_cat}/{c['slug']}/index.html",
               f'<!doctype html>\n<html lang="ko"><head><meta charset="utf-8">'
               f'<title>{html.escape(target["title"])} | {html.escape(brand_full)}</title>'
               f'<link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0; url={u}">'
               f'<script>location.replace({json.dumps(new_url)} + location.search + location.hash)</script>'
-              f'</head><body><p>이 글은 <a href="{u}">{html.escape(target["title"])}</a>에 합쳐졌어요.</p></body></html>\n')
+              f'</head><body><p><a href="{u}">{html.escape(target["title"])}</a> — {why}.</p></body></html>\n')
 
     # 분류 페이지
     for cat in site["categories"]:
@@ -663,14 +670,16 @@ def main():
     if sched:
         print(f"\n📅 예약 발행 — 첫 글 {sched['launch']}, {sched['every']}일마다 1편 (오늘 {build.today}, 한국 시간)")
         for c in sorted(columns, key=lambda c: (c["publish_on"], c["slug"])):
-            if c.get("merged_into"):
+            if c.get("moved_to"):
+                state = f"본 사이트로 이사 → {c['moved_to']} (옛 주소는 새 주소로 넘어가요)"
+            elif c.get("merged_into"):
                 state = f"합쳐짐 → {c['merged_into']} (옛 주소는 새 글로 넘어가요)"
             elif c["problems"]:
                 state = "차례 지남 · 승인되면 바로 올라가요" if c["publish_on"] <= build.today else "아직 발행 못 함 (위 ⛔ 참고)"
             else:
                 state = "올라가 있음" if not c["waiting"] else "승인됨 · 대기"
             print(f"  {c['publish_on']}  {c['slug']}  ({state})")
-        late = [c for c in columns if c["problems"] and not c.get("merged_into") and c["publish_on"] <= build.today]
+        late = [c for c in columns if c["problems"] and not c.get("merged_into") and not c.get("moved_to") and c["publish_on"] <= build.today]
         if late:
             print(f"  ⚠️ 차례가 지났는데 아직 못 올라간 글이 {len(late)}편이에요. 한꺼번에 승인하면 같은 날 여러 편이 올라가요 —"
                   " 늦은 글은 머리말에 publish_on 날짜를 새로 적어 주세요.")
