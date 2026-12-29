@@ -179,7 +179,8 @@
 ## 2026-12-30 새벽 — 사장님 「그래」(재회·이별 글 끝 무료 칸 + 본 사이트로 옮길 10편 고르기)
 - (끝남) **재회·이별 글 끝(자주 묻는 질문 아래)에 「내 재회 가능성 무료로 보기」 칸 하나** — site.yml `free_test`(끄려면 url 비우기, 빼는 글은 `skip`). 본 사이트 `/free/reunion`으로 연결, 꼬리표 utm_medium=free_end. 버튼을 늘리지 않으려고 본문 가운데에는 안 넣음(10/08 사장님 결정).
 - 방향: 새 글을 늘리거나 색인 요청을 다시 누르지 않음. **10편만 골라 본 사이트(www) 안 새 페이지로 다시 만들어 시험** → 4주 뒤 구글에 몇 편 들어갔는지 보고 더 옮길지 정함. 나머지 글은 noindex로 숨기지 않음(빙에도 들어가 있고 ChatGPT로 들어온 구매가 있음). 옛 주소는 글마다 새 주소로 넘김(0초 넘김 — 구글이 영구 이동으로 봄). 도메인 기록은 안 건드림.
-- 대기: 옮길 10편 목록을 사장님이 확인.
+- 10편 후보(사장님 확인 대기): samjae-2027 · what-kind-of-year-is-2027 · tojeongbigyeol-table-2027 · dohwasal-hongyeomsal · mbti-vs-saju-gunghap · when-does-slump-come · crush-saju · ex-left-me-on-read · avoidant-boyfriend-ghosted-me · when-will-my-ex-contact-me. 고른 기준 = 구글 월 검색량(12/29 통로지도) + 상품과 가까움. reunion-saju-where-and-how는 ChatGPT로 들어온 구매가 있던 글이라 안 건드림.
+- 서치 콘솔(12/30 05:50 봄, 칼럼 속성): 색인 5 · 안 됨 82 · 클릭은 11월 중순 뒤로 0. **본 사이트(myocheck.kr 도메인 속성)는 「확인 안됨」** — 소유 확인이 안 돼 www 쪽 색인 요청·숫자를 못 봄. 사장님 「그래」 뒤에 등록.
 
 ## 지금 상태 (2026-10-08 저녁, 18:55 갱신 — 위 10/26 항목이 더 최신)
 - 사이트 공개 중, 검색 허용(allow_indexing: true), 첫 발행일 2026-10-06, 하루 1편 예약 발행 (매일 한국 시간 0시 10분).
