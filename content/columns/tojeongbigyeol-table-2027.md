@@ -3,6 +3,7 @@ title: 2027 토정비결 조견표, 어떻게 보는 거예요?
 seo_title: '2027 토정비결 조견표 보는 법, 세 자리 찾기'   # 검색 결과용 제목 (30자 이내)
 subtitle: 나이·태어난 달·태어난 날로 세 자리 숫자만 찾으면 돼요
 slug: tojeongbigyeol-table-2027
+moved_to: https://www.myocheck.kr/column/tojeongbigyeol-table-2027   # 2026-12-30 본 사이트로 이사 (여기 글은 기록용)
 category: newyear-2027
 product: newyear-2027
 character: geekz
