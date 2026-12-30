@@ -3,6 +3,7 @@ title: 2027년 정미년은 어떤 해예요? 띠 운세보다 먼저 볼 것
 seo_title: '2027년 정미년은 어떤 해? 띠 운세보다 먼저 볼 것'   # 검색 결과용 제목 (30자 이내)
 subtitle: 붉은 양의 해, 사람마다 다르게 오는 이유
 slug: what-kind-of-year-is-2027
+moved_to: https://www.myocheck.kr/column/what-kind-of-year-is-2027   # 2026-12-30 본 사이트로 이사 (여기 글은 기록용)
 category: newyear-2027
 product: newyear-2027
 character: geekz
