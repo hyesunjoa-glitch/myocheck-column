@@ -4,9 +4,9 @@ seo_title: '대운 바뀌는 시기, 2027년이 나에게 그 해일까?'   # �
 subtitle: 10년마다 바뀌는 큰 흐름, 바뀌는 나이는 사람마다 달라요
 slug: daeun-change-2027
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 3          # 이 글의 질문에 답하는 결과지 장 (결국, 판이 바뀌는 일)
+report_chapter: 5          # 프리미엄 종합사주 결과지 5장
 
 # 표지 말풍선 — 두 말투 모두 적어 둬요
 cover_say:

@@ -4,9 +4,9 @@ seo_title: '아홉수·삼재 겹친 2027년, 조심해야 할까?'   # 검색 �
 subtitle: 숫자 하나, 띠 하나 — 둘 다 무엇에 기대는 말인지부터
 slug: ahopsu-and-samjae
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 3          # 이 글의 질문에 답하는 결과지 장 (결국, 판이 바뀌는 일)
+report_chapter: 2          # 프리미엄 종합사주 결과지 2장
 
 # 표지 말풍선 — 두 말투 모두 적어 둬요
 cover_say:

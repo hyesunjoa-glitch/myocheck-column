@@ -4,9 +4,9 @@ seo_title: '2027년 이직해도 될까? 사주로 보는 이직 시기'   # 검
 subtitle: 언제 옮기느냐보다, 단계마다 언제 무엇을 보느냐예요
 slug: job-change-timing-2027
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 4          # 이 글의 질문에 답하는 결과지 장 (계획에 없던 기회)
+report_chapter: 3          # 프리미엄 종합사주 결과지 3장
 
 # 표지 말풍선 — 두 말투 모두 적어 둬요
 cover_say:

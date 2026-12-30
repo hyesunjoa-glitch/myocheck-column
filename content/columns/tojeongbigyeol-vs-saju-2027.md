@@ -4,9 +4,9 @@ seo_title: '2027 토정비결 vs 사주 신년운세, 뭐가 달라요?'   # 검
 subtitle: 같은 '새해 운세'인데 재료부터 달라요
 slug: tojeongbigyeol-vs-saju-2027
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 7          # 이 글의 질문에 답하는 결과지 장 (Z가 표시해둔 12개월)
+report_chapter: 2          # 프리미엄 종합사주 결과지 2장
 
 # 표지 말풍선 — 두 말투 모두 적어 둬요
 cover_say:

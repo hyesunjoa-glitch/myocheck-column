@@ -266,7 +266,7 @@
 {# ── 떠 있는 버튼: 짧은 답을 지나면 나타나요 ── #}
 <div class="float" aria-hidden="true" data-show="false">
   <a class="float-in" href="{{ cta_url['cta_sticky'] }}" data-cta="cta_sticky" data-product="{{ product_key }}" data-column="{{ col.slug }}" tabindex="-1">
-    {% if character %}<img src="{{ root }}{{ character.image }}" alt="" width="40" height="40">{% endif %}
+    {% if product.face or character %}<img src="{{ root }}{{ product.face or character.image }}" alt="" width="40" height="40">{% endif %}
     <span class="float-text"><span>{{ product.name }}</span>{{ product.float_line or product.hook }}</span>
     <span class="float-go">보러 가기</span>
   </a>

@@ -4,9 +4,9 @@ seo_title: '2027년 연애운, 사주로 뭘 보면 될까?'   # 검색 결과�
 subtitle: 솔로·연애 중·헤어진 사람, 먼저 볼 곳이 달라요
 slug: love-fortune-2027
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 6          # 이 글의 질문에 답하는 결과지 장 (남을 사람, 멀어질 사람 — 연애운)
+report_chapter: 4          # 프리미엄 종합사주 결과지 4장
 
 # 표지 말풍선 — 두 말투 모두 적어 둬요
 cover_say:

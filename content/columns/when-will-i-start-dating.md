@@ -4,9 +4,9 @@ seo_title: '나는 언제 연애할까? 사주로 연애 시기 보는 법'   # 
 subtitle: 「올해 연애운 좋다」는 말보다, 몇 월에 마음 문이 열리는지가 더 쓸모 있어요
 slug: when-will-i-start-dating
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 6          # 6장 남을 사람, 멀어질 사람 (연애운)
+report_chapter: 4          # 프리미엄 종합사주 결과지 4장
 publish_on: 2026-12-17
 
 cover_say:

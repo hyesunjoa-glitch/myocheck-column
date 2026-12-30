@@ -4,9 +4,9 @@ seo_title: '띠 기준 입춘? 설날? 빠른년생 띠까지'   # 검색 결과
 subtitle: 양력 1월 1일에는 띠가 바뀌지 않아요
 slug: tti-starts-ipchun-or-seollal
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 1          # 이 글의 질문에 답하는 결과지 장
+report_chapter: 2          # 프리미엄 종합사주 결과지 2장
 
 # 표지 말풍선 — 두 말투 모두 적어 둬요
 cover_say:

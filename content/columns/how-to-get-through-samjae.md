@@ -4,9 +4,9 @@ seo_title: '삼재 피하는 법, 삼재 부적 효과 있을까?'   # 검색 �
 subtitle: 옛 풍속은 피하는 법보다 '잘 지나가는 법'에 가까워요
 slug: how-to-get-through-samjae
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 7          # 이 글의 질문에 답하는 결과지 장 (Z가 표시해둔 12개월)
+report_chapter: 6          # 프리미엄 종합사주 결과지 6장
 
 # 표지 말풍선 — 두 말투 모두 적어 둬요
 cover_say:

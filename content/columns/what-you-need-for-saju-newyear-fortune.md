@@ -4,9 +4,9 @@ seo_title: '사주 신년운세 볼 때 필요한 것, 시간 몰라도 될까' 
 subtitle: 넣는 정보가 정확할수록, 2027년이 내 얘기가 돼요
 slug: what-you-need-for-saju-newyear-fortune
 category: newyear-2027
-product: newyear-2027
+product: premium-jonghap   # 2026-12-30 신년 글 링크 번갈아(사장님)
 character: geekz
-report_chapter: 7          # 이 글의 질문에 답하는 결과지 장 (Z가 표시해둔 12개월)
+report_chapter: 2          # 프리미엄 종합사주 결과지 2장
 
 # 표지 말풍선 — 두 말투 모두 적어 둬요
 cover_say:
