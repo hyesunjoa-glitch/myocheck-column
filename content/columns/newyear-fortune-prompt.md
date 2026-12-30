@@ -3,6 +3,7 @@ title: 챗GPT 신년운세 프롬프트, 그대로 써도 될까요?
 seo_title: '챗GPT 신년운세 프롬프트, 쓰기 전 확인할 것'   # 검색 결과용 제목 (30자 이내)
 subtitle: 프롬프트보다 먼저, 넣는 정보와 계산을 확인해요
 slug: newyear-fortune-prompt
+moved_to: https://www.myocheck.kr/column/newyear-fortune-prompt   # 2026-12-30 본 사이트로 이사 (여기 글은 기록용)
 category: newyear-2027
 product: newyear-2027
 character: geekz
